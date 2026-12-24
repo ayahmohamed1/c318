@@ -102,7 +102,7 @@ export const INVITATION_DATA = {
 
   // دريس كود الحفل وألوان الملابس المقترحة
   dressCode: {
-    title: "كود اللباس",
+    title: "كود اللبس",
     subtitle: "نتمنى أن ترتدوا إحدى درجات الألوان التالية:",
     colors: [
       { id: 1, name: "كرزي بينك", nameAr: "كرزي بينك", hex: "#DE3163" },
